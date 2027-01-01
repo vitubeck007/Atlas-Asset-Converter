@@ -1,0 +1,406 @@
+[
+  {
+    "amostra": "Lampiao-Cobre",
+    "ferramenta": "objects",
+    "arquivos": [
+      {
+        "caminho": "Amostras/Lampiao-Cobre.png",
+        "dimensoes": [
+          256,
+          256
+        ],
+        "sha256": "242be6d714f70c0d6dd5f43514fdba223f34a2222abaaf2bdd8f0b4e58dc2ca3"
+      }
+    ]
+  },
+  {
+    "amostra": "Vaso-Jade",
+    "ferramenta": "objects",
+    "arquivos": [
+      {
+        "caminho": "Amostras/Vaso-Jade.png",
+        "dimensoes": [
+          256,
+          256
+        ],
+        "sha256": "ea99ed3e8949b26719bc4fd5112bb0730bdade35262ab04af74dca62c0224914"
+      }
+    ]
+  },
+  {
+    "amostra": "Corda-Cobre",
+    "ferramenta": "paths",
+    "arquivos": [
+      {
+        "caminho": "Amostras/paths/Corda-Cobre.png",
+        "dimensoes": [
+          512,
+          64
+        ],
+        "sha256": "53204264fcb9d89859a317a2fb81a8a42e507ed596c0c2e86508171f7f9bf17e"
+      }
+    ]
+  },
+  {
+    "amostra": "Corrente-Jade",
+    "ferramenta": "paths",
+    "arquivos": [
+      {
+        "caminho": "Amostras/paths/Corrente-Jade.png",
+        "dimensoes": [
+          512,
+          64
+        ],
+        "sha256": "698905e6ab470a4ac0ce7e8980b2727b7dd2795bd8c142513ecdcbf7486f3835"
+      }
+    ]
+  },
+  {
+    "amostra": "Losangos-Cobre",
+    "ferramenta": "patterns",
+    "arquivos": [
+      {
+        "caminho": "Amostras/patterns/Losangos-Cobre.png",
+        "dimensoes": [
+          256,
+          256
+        ],
+        "sha256": "86e3be45e39531d0763cbf92d15f7d9ec95e1af7aeb9c7b0c47c1e2d493c9614"
+      }
+    ]
+  },
+  {
+    "amostra": "Losangos-Jade",
+    "ferramenta": "patterns",
+    "arquivos": [
+      {
+        "caminho": "Amostras/patterns/Losangos-Jade.png",
+        "dimensoes": [
+          256,
+          256
+        ],
+        "sha256": "d2ebde6e35d60b524ef1f8c48584241c95d805ff8ec8476ad56a9cdb3890d21e"
+      }
+    ]
+  },
+  {
+    "amostra": "Graos-Cobre",
+    "ferramenta": "terrain",
+    "arquivos": [
+      {
+        "caminho": "Amostras/terrain/Graos-Cobre.png",
+        "dimensoes": [
+          512,
+          512
+        ],
+        "sha256": "2e1178099cb06767f37d8baa539b780c5f7d9a5b20682f2fddedc71c57534285"
+      }
+    ]
+  },
+  {
+    "amostra": "Graos-Jade",
+    "ferramenta": "terrain",
+    "arquivos": [
+      {
+        "caminho": "Amostras/terrain/Graos-Jade.png",
+        "dimensoes": [
+          512,
+          512
+        ],
+        "sha256": "ae27a489a293d403a64cc7be38d9565cdc8c212ee90e1767cab71b1cf19f4867"
+      }
+    ]
+  },
+  {
+    "amostra": "Lajotas-Cobre",
+    "ferramenta": "tilesets",
+    "arquivos": [
+      {
+        "caminho": "Amostras/tilesets/Lajotas-Cobre/piso.png",
+        "dimensoes": [
+          1024,
+          1024
+        ],
+        "sha256": "c9dc99c0e4d2286e688172fd2ac4c40b4ae8866d80173041839c4966e5181073"
+      }
+    ]
+  },
+  {
+    "amostra": "Lajotas-Jade",
+    "ferramenta": "tilesets",
+    "arquivos": [
+      {
+        "caminho": "Amostras/tilesets/Lajotas-Jade/piso.png",
+        "dimensoes": [
+          1024,
+          1024
+        ],
+        "sha256": "ef0d15cf40647c63dd9c92ffda36c86bfb3fcb624c67ea167971b92559bc4f5f"
+      }
+    ]
+  },
+  {
+    "amostra": "Muro-Cobre",
+    "ferramenta": "walls",
+    "arquivos": [
+      {
+        "caminho": "Amostras/walls/Muro-Cobre/wall.png",
+        "dimensoes": [
+          512,
+          128
+        ],
+        "sha256": "a1dbd936e01e694139456eb1799e27346237e96bc08153dd03a0d56f79a84bf7"
+      },
+      {
+        "caminho": "Amostras/walls/Muro-Cobre/end.png",
+        "dimensoes": [
+          128,
+          128
+        ],
+        "sha256": "a6d1fadbb8c43095f40d2712d90f5343ca13f53c728a32addc58d532022c6bdc"
+      }
+    ]
+  },
+  {
+    "amostra": "Muro-Jade",
+    "ferramenta": "walls",
+    "arquivos": [
+      {
+        "caminho": "Amostras/walls/Muro-Jade/wall.png",
+        "dimensoes": [
+          512,
+          128
+        ],
+        "sha256": "cf87b7de56e0c7ad5b2085022ac43f544afdd74abcbde79423c5096098022f9e"
+      },
+      {
+        "caminho": "Amostras/walls/Muro-Jade/end.png",
+        "dimensoes": [
+          128,
+          128
+        ],
+        "sha256": "1d1f87ead0864323dd22d05c8094aa0990ab29457f93cd3d33c152f66e15288c"
+      }
+    ]
+  },
+  {
+    "amostra": "Porta-Cobre",
+    "ferramenta": "portals",
+    "arquivos": [
+      {
+        "caminho": "Amostras/portals/Porta-Cobre/portal.png",
+        "dimensoes": [
+          256,
+          256
+        ],
+        "sha256": "9855c7cd95a0db89d89af4015060c57fa98b920359a26a3a6b9d769af4c8a3c2"
+      }
+    ]
+  },
+  {
+    "amostra": "Janela-Jade",
+    "ferramenta": "portals",
+    "arquivos": [
+      {
+        "caminho": "Amostras/portals/Janela-Jade/portal.png",
+        "dimensoes": [
+          256,
+          256
+        ],
+        "sha256": "1f3535ee60be9e6af92374c05c364955569650c05a4ec1d7dafc243e0c09b920"
+      }
+    ]
+  },
+  {
+    "amostra": "Telhas-Cobre",
+    "ferramenta": "roofs",
+    "arquivos": [
+      {
+        "caminho": "Amostras/roofs/Telhas-Cobre/tiles.png",
+        "dimensoes": [
+          512,
+          512
+        ],
+        "sha256": "39643c6706621f6d7a0d6e7eab6902bc5651d008b90c596aeb122cba459f6713"
+      },
+      {
+        "caminho": "Amostras/roofs/Telhas-Cobre/edge.png",
+        "dimensoes": [
+          512,
+          64
+        ],
+        "sha256": "30d09b1aea8db36140012c1d93d3f036c3e4d4c1f684d4e40d35540c9fbf6fa6"
+      },
+      {
+        "caminho": "Amostras/roofs/Telhas-Cobre/ridge.png",
+        "dimensoes": [
+          512,
+          48
+        ],
+        "sha256": "0b7f73717d2eb93cf7bfefcc5b63eb86992dcb8df80dd022aa80b32c340b0ff6"
+      },
+      {
+        "caminho": "Amostras/roofs/Telhas-Cobre/hip.png",
+        "dimensoes": [
+          512,
+          32
+        ],
+        "sha256": "98c7a77c5f1b172a8d95227fb764693d1b75754ebd39a800a99f4f73d7627e26"
+      }
+    ]
+  },
+  {
+    "amostra": "Telhas-Jade",
+    "ferramenta": "roofs",
+    "arquivos": [
+      {
+        "caminho": "Amostras/roofs/Telhas-Jade/tiles.png",
+        "dimensoes": [
+          512,
+          512
+        ],
+        "sha256": "ecf8f1ccba77019c5b5680f32bfec8c9470995bfe0c9662d0227c0c8b539626f"
+      },
+      {
+        "caminho": "Amostras/roofs/Telhas-Jade/edge.png",
+        "dimensoes": [
+          512,
+          64
+        ],
+        "sha256": "62fc645cc624adcdb8025f3e9cf48d821ecc4d9f28025a8973edd092159180cf"
+      },
+      {
+        "caminho": "Amostras/roofs/Telhas-Jade/ridge.png",
+        "dimensoes": [
+          512,
+          48
+        ],
+        "sha256": "b9d20958b826566e591d2474a11280dded64ba904b6228fa47eea419907a5706"
+      },
+      {
+        "caminho": "Amostras/roofs/Telhas-Jade/hip.png",
+        "dimensoes": [
+          512,
+          32
+        ],
+        "sha256": "9669408e2881bc525d6a98d62e300af43d9e232cc688401705ff127f37b43cba"
+      }
+    ]
+  },
+  {
+    "amostra": "Incrustacao-Cobre",
+    "ferramenta": "materials",
+    "arquivos": [
+      {
+        "caminho": "Amostras/materials/Incrustacao-Cobre/tile.png",
+        "dimensoes": [
+          256,
+          256
+        ],
+        "sha256": "2a5f4f13b95be750aa0e33c4cdab279bb5282bbb38fd701de6d918e501a486f2"
+      },
+      {
+        "caminho": "Amostras/materials/Incrustacao-Cobre/border.png",
+        "dimensoes": [
+          256,
+          64
+        ],
+        "sha256": "1a6077c432e794b93a227a4e8046957f2cd5a6d86b22c2b67af0d7da52702d45"
+      }
+    ]
+  },
+  {
+    "amostra": "Incrustacao-Jade",
+    "ferramenta": "materials",
+    "arquivos": [
+      {
+        "caminho": "Amostras/materials/Incrustacao-Jade/tile.png",
+        "dimensoes": [
+          256,
+          256
+        ],
+        "sha256": "edc53d6aa5be08b0f6025e86eac7b9f6a0e9cfb0c397366b2cb477fe62952c32"
+      },
+      {
+        "caminho": "Amostras/materials/Incrustacao-Jade/border.png",
+        "dimensoes": [
+          256,
+          64
+        ],
+        "sha256": "3a6616a2bde1e4a527913858751ba6a4a83676a8e7fa8389bbf1812166613aac"
+      }
+    ]
+  },
+  {
+    "amostra": "Gruta-Cobre",
+    "ferramenta": "caves",
+    "arquivos": [
+      {
+        "caminho": "Amostras/caves/Gruta-Cobre/floor.png",
+        "dimensoes": [
+          512,
+          512
+        ],
+        "sha256": "396ab02ea96bb590d71a513574318dbc53ad6a34485706d07cc218cffe845d34"
+      },
+      {
+        "caminho": "Amostras/caves/Gruta-Cobre/wall.png",
+        "dimensoes": [
+          512,
+          96
+        ],
+        "sha256": "5612f95be3664368f65a93b526ef38c234f9802ffd1e558d128d5b64b326847e"
+      }
+    ]
+  },
+  {
+    "amostra": "Gruta-Jade",
+    "ferramenta": "caves",
+    "arquivos": [
+      {
+        "caminho": "Amostras/caves/Gruta-Jade/floor.png",
+        "dimensoes": [
+          512,
+          512
+        ],
+        "sha256": "f90946b764557c93d65f0458aaf27c46955ae86b01f9bedb080700f4a7342f0d"
+      },
+      {
+        "caminho": "Amostras/caves/Gruta-Jade/wall.png",
+        "dimensoes": [
+          512,
+          96
+        ],
+        "sha256": "da235e4422f42b3161ad63b21dd8bafc64e4d5b65ce12b8c8c8a94fad903be68"
+      }
+    ]
+  },
+  {
+    "amostra": "Brasa-Difusa",
+    "ferramenta": "lights",
+    "arquivos": [
+      {
+        "caminho": "Amostras/lights/Brasa-Difusa/mask.png",
+        "dimensoes": [
+          512,
+          512
+        ],
+        "sha256": "743cb370e6c691d35b43f8f8444fff023d2714c92ab74c24773a45482e614065"
+      }
+    ]
+  },
+  {
+    "amostra": "Facho-Obliquo",
+    "ferramenta": "lights",
+    "arquivos": [
+      {
+        "caminho": "Amostras/lights/Facho-Obliquo/mask.png",
+        "dimensoes": [
+          512,
+          512
+        ],
+        "sha256": "7c8776d0d52de43c91f3e1b911cfd224c05edcf8ea273f6e57fb475c3932ee24"
+      }
+    ]
+  }
+]

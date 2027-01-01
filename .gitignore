@@ -1,0 +1,11 @@
+/local/
+/tools/
+/build/
+/dist/
+/.venv/
+__pycache__/
+*.pyc
+*.sqlite3
+*.dungeondraft_pack
+*.dungeondraft_map
+*.zip

@@ -12,9 +12,13 @@ Atlas turns image folders into local `.dungeondraft_pack` files. Review the prop
 
 Use Windows 10 build 19041 or later, or Windows 11 x64, with .NET Framework 4.8 and a modern browser. Allow about 600 MB free during installation and additional space for your libraries and revisions. Dungeondraft is required to use packs in the editor. [Building from source](docs/BUILD.md) is optional.
 
-> **Windows SmartScreen notice** — Setup and Atlas.exe are unsigned. Windows may show “Unknown publisher” or block execution. Download the installer and checksum only from the [official v0.5 release](https://github.com/vitubeck007/Atlas-Asset-Converter/releases/tag/v0.5). Stop if the SHA-256 differs or your antivirus detects a threat. Keep Windows protections enabled.
+**[Download Atlas for Windows x64](https://github.com/vitubeck007/Atlas-Asset-Converter/releases/download/v0.5/Atlas-v0.5-Setup.exe)**
 
-1. Under [Releases](https://github.com/vitubeck007/Atlas-Asset-Converter/releases), download `Atlas-v0.5-Setup.exe` and compare its SHA-256 with the companion `.sha256` file. Open it, choose a language and review the terms. Setup downloads about 54 MB for your Windows account. Start **Atlas** from the Start menu and keep the session window open.
+Only the .exe is needed. The optional .sha256 file lets you check the download.
+
+> **Windows SmartScreen notice** — Setup and Atlas.exe are unsigned. Windows may show “Unknown publisher” or block execution. Use only the [official v0.5 release](https://github.com/vitubeck007/Atlas-Asset-Converter/releases/tag/v0.5). Stop if the SHA-256 differs or your antivirus detects a threat. Keep Windows protections enabled.
+
+1. Open the installer, choose a language and review the terms. Setup downloads about 54 MB for your Windows account. Start **Atlas** from the Start menu and keep the session window open.
 2. Choose **Add library**, pick an image folder and select **Add and simulate**. In **Review**, open a primary image, choose a tool and check linked components before saving the draft.
 3. Select **Simulate changes** to preview changes. Check pending items and texture counts. **Build private revision** builds affected packs. Unresolved items may be left out.
 4. Under **Packs**, select the packs, then choose **Export selection** and **Export copies**. Point Dungeondraft's **Assets** folder to the exported packs and enable them for the map. Keep one revision per ID and back up earlier packs before replacing them.

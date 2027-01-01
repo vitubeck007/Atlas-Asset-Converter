@@ -12,9 +12,13 @@ O Atlas transforma uma biblioteca de imagens em pacotes locais `.dungeondraft_pa
 
 Use Windows 10 a partir da compilação 19041 ou Windows 11, em 64 bits, com .NET Framework 4.8 e um navegador moderno. Reserve cerca de 600 MB livres durante a instalação e espaço adicional para suas bibliotecas e revisões. O Dungeondraft é necessário para utilizar os pacotes no editor. A [compilação pelo código-fonte](docs/BUILD.md) é opcional.
 
-> **Aviso do Windows SmartScreen** — O instalador e o Atlas.exe não têm assinatura digital. O Windows pode mostrar “Fornecedor desconhecido” ou impedir a execução. Baixe o instalador e o arquivo de verificação somente da [release oficial v0.5](https://github.com/vitubeck007/Atlas-Asset-Converter/releases/tag/v0.5). Se o SHA-256 divergir ou o antivírus detectar uma ameaça, interrompa a instalação. Mantenha as proteções do Windows ativadas.
+**[Baixar Atlas para Windows x64](https://github.com/vitubeck007/Atlas-Asset-Converter/releases/download/v0.5/Atlas-v0.5-Setup.exe)**
 
-1. Em [Releases](https://github.com/vitubeck007/Atlas-Asset-Converter/releases), baixe `Atlas-v0.5-Setup.exe` e confira o SHA-256 no arquivo `.sha256` correspondente. Abra o instalador, escolha o idioma e leia os termos. A instalação baixa cerca de 54 MB para sua conta do Windows. Abra **Atlas** pelo menu Iniciar e mantenha a janela da sessão aberta.
+Para instalar, basta o arquivo .exe. O arquivo .sha256 é opcional e serve para conferir a integridade do download.
+
+> **Aviso do Windows SmartScreen** — O instalador e o Atlas.exe não têm assinatura digital. O Windows pode mostrar “Fornecedor desconhecido” ou impedir a execução. Use somente a [release oficial v0.5](https://github.com/vitubeck007/Atlas-Asset-Converter/releases/tag/v0.5). Se o SHA-256 divergir ou o antivírus detectar uma ameaça, interrompa a instalação. Mantenha as proteções do Windows ativadas.
+
+1. Abra o instalador, escolha o idioma e leia os termos. A instalação baixa cerca de 54 MB para sua conta do Windows. Abra **Atlas** pelo menu Iniciar e mantenha a janela da sessão aberta.
 2. Em **Adicionar biblioteca**, escolha uma pasta de imagens e use **Adicionar e simular**. Em **Revisão**, abra uma imagem principal, selecione a ferramenta e confira os componentes antes de salvar o rascunho.
 3. Use **Simular alterações**. Confira as pendências e a quantidade de texturas. **Gerar revisão privada** processa os pacotes afetados. Arquivos pendentes podem ficar fora da geração.
 4. Em **Pacotes**, selecione os desejados e use **Exportar seleção** e **Exportar cópias**. A pasta exibida contém os pacotes. No Dungeondraft, selecione a pasta em **Assets** e ative os pacotes do mapa. Mantenha uma única revisão por ID e guarde cópias anteriores antes de trocá-las.

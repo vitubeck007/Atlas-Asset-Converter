@@ -4,7 +4,7 @@
 
 [Português do Brasil](README.pt-BR.md) · [Tool reference](docs/TOOLS.md) · [Release notes](CHANGELOG.md)
 
-Atlas turns image folders into local `.dungeondraft_pack` files. Review the proposed tools, link multi-image styles and simulate changes before rebuilding affected packs. Atlas opens in English in your default browser. Select the Brazilian flag **PT** in the upper right to switch to Portuguese. Select the US flag **EN** to switch back. Atlas remembers your choice on this PC. Conversion, thumbnail generation with GoPackager and export checks run on your PC.
+Atlas turns image folders into local `.dungeondraft_pack` files. Review the proposed tools, link multi-image styles and simulate changes before rebuilding affected packs. Conversion, thumbnail generation with GoPackager and export checks run on your PC.
 
 **11 tools** — objects, paths, patterns, terrain, simple floors, walls, doors and windows, roofs, materials, caves and lights.
 

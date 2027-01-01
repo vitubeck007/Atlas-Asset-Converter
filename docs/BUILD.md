@@ -27,6 +27,20 @@ py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m atlas
 ```
 
+## Windows Setup / Instalador Windows
+
+**EN** — Use the source tree, Python environment and verified CLI above. Install [Inno Setup](https://jrsoftware.org/isdl.php) with Brazilian Portuguese support. The reference build uses 6.7.4 and the Windows .NET Framework 4.8 C# compiler. Adjust the compiler path if needed.
+
+**PT** — Use o código-fonte, o ambiente Python e o CLI conferido acima. Instale o [Inno Setup](https://jrsoftware.org/isdl.php) com suporte a português brasileiro. A referência usa a versão 6.7.4 e o compilador C# do .NET Framework 4.8 do Windows. Ajuste o caminho do compilador se necessário.
+
+```powershell
+.\.venv\Scripts\python.exe setup\build.py --iscc "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe"
+```
+
+**EN** — Output is `dist/Atlas-v0.5-Setup.exe` and its SHA-256 file. The build uses `setup/payload.txt` and checks the example inventory. Setup downloads only the fixed releases in `setup/dependencies.tsv`, verifies their hashes and tests the runtime before installation. Keep the original archives on their hosts. A missing or changed file stops installation. Updating dependencies requires reviewing the archives and licenses and updating the checks. Use `--trial` with a disposable directory to test without shortcuts, automatic launch or registration in Installed apps.
+
+**PT** — A saída é `dist/Atlas-v0.5-Setup.exe` e seu arquivo SHA-256. A compilação usa `setup/payload.txt` e confere o inventário de exemplos. O instalador baixa apenas as versões fixadas em `setup/dependencies.tsv`, verifica os hashes e testa o ambiente antes da instalação. Mantenha os arquivos originais nos servidores dos fornecedores. Um arquivo ausente ou alterado interrompe a instalação. Ao atualizar dependências, revise os arquivos, as licenças e as verificações. Use `--trial` com uma pasta descartável para testar sem atalhos, abertura automática ou registro em Aplicativos instalados.
+
 ## PowerShell · Tests and portable build / Testes e compilação portátil
 
 ```powershell

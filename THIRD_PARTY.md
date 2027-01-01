@@ -4,6 +4,20 @@
 
 **PT** — Os titulares dos componentes abaixo conservam seus direitos. Valem os termos de cada componente, inclusive permissões mais amplas. Preserve os avisos, condições e isenções originais nas cópias autorizadas. Os créditos não implicam endosso. O código-fonte inclui ícones e avisos. A edição portátil também leva os binários de execução e suas licenças em `Licencas/`. Ferramentas de desenvolvimento instaladas separadamente seguem licenças próprias.
 
+## Windows Setup / Instalador Windows
+
+**EN** — Built with [Inno Setup 6.7.4](https://jrsoftware.org/), © 1997–2026 Jordan Russell, portions © 2000–2026 Martijn Laan. [Inno Setup license](https://github.com/jrsoftware/issrc/blob/is-6_7_4/license.txt). Setup includes the GoPackager CLI and interface icons listed below. The launcher uses Windows .NET Framework. Setup downloads the original distributions directly to your computer and keeps their notices. The table’s Python 3.12, Tcl/Tk 8.6, PyInstaller and `Licencas/` references apply to the separate portable build.
+
+**PT** — Criado com o [Inno Setup 6.7.4](https://jrsoftware.org/), © 1997–2026 Jordan Russell, partes © 2000–2026 Martijn Laan. [Licença do Inno Setup](https://github.com/jrsoftware/issrc/blob/is-6_7_4/license.txt). O instalador inclui o GoPackager CLI e os ícones indicados abaixo. O iniciador usa o .NET Framework do Windows. O instalador baixa as distribuições originais diretamente para o computador e preserva seus avisos. As referências da tabela a Python 3.12, Tcl/Tk 8.6, PyInstaller e `Licencas/` correspondem à compilação portátil separada.
+
+| Download | Installed notices / Avisos instalados |
+|---|---|
+| [CPython 3.14.11](https://docs.python.org/3.14/license.html), Tcl/Tk 9, Windows components / componentes Windows | `runtime/LICENSE.txt` |
+| [Pillow 13.0.0](https://pypi.org/project/pillow/13.0.0/) | `runtime/Lib/site-packages/pillow-13.0.0.dist-info/licenses/LICENSE` |
+| [NumPy 2.3.5](https://pypi.org/project/numpy/2.3.5/) | `runtime/Lib/site-packages/numpy-2.3.5.dist-info/LICENSE.txt` |
+
+## Shared components and portable build / Componentes comuns e compilação portátil
+
 | Component / Componente | Use / Uso | Terms and notices / Termos e avisos |
 |---|---|---|
 | Lucide and Feather | SVG interface icons / Ícones da interface | ISC and MIT · [Lucide and Cole Bemis](atlas/LICENSE-Lucide.txt) |

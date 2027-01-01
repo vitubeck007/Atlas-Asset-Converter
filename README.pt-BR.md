@@ -10,17 +10,19 @@ O Atlas transforma uma biblioteca de imagens em pacotes locais `.dungeondraft_pa
 
 ## Windows x64
 
-Quando disponível, a distribuição portátil é `Atlas-v0.5-Windows-x64.zip`, na seção **Releases** do repositório. O código-fonte exige Python e o download separado do GoPackager. [Compilação e testes](docs/BUILD.md)
+Use Windows 10 a partir da compilação 19041 ou Windows 11, em 64 bits, com .NET Framework 4.8 e um navegador moderno. Reserve cerca de 600 MB livres durante a instalação e espaço adicional para suas bibliotecas e revisões. O Dungeondraft é necessário para utilizar os pacotes no editor. A [compilação pelo código-fonte](docs/BUILD.md) é opcional.
 
-O Atlas requer Windows x64, navegador moderno, permissão para gravar no perfil do usuário e espaço para cópias temporárias e revisões. O Dungeondraft é necessário para utilizar os pacotes no editor. O ZIP portátil contém o Python e o GoPackager. O executável desta edição não tem assinatura digital do autor.
+> **Aviso do Windows SmartScreen** — O instalador e o Atlas.exe não têm assinatura digital. O Windows pode mostrar “Fornecedor desconhecido” ou impedir a execução. Baixe o instalador e o arquivo de verificação somente da [release oficial v0.5](https://github.com/vitubeck007/Atlas-Asset-Converter/releases/tag/v0.5). Se o SHA-256 divergir ou o antivírus detectar uma ameaça, interrompa a instalação. Mantenha as proteções do Windows ativadas.
 
-1. Confira o SHA-256 do download em `SHA256SUMS.txt`. Extraia a pasta inteira e abra `Atlas/Atlas.exe`. Mantenha a janela de sessão aberta. A pasta `_internal` acompanha o executável.
+1. Em [Releases](https://github.com/vitubeck007/Atlas-Asset-Converter/releases), baixe `Atlas-v0.5-Setup.exe` e confira o SHA-256 no arquivo `.sha256` correspondente. Abra o instalador, escolha o idioma e leia os termos. A instalação baixa cerca de 54 MB para sua conta do Windows. Abra **Atlas** pelo menu Iniciar e mantenha a janela da sessão aberta.
 2. Em **Adicionar biblioteca**, escolha uma pasta de imagens e use **Adicionar e simular**. Em **Revisão**, abra uma imagem principal, selecione a ferramenta e confira os componentes antes de salvar o rascunho.
 3. Use **Simular alterações**. Confira as pendências e a quantidade de texturas. **Gerar revisão privada** processa os pacotes afetados. Arquivos pendentes podem ficar fora da geração.
 4. Em **Pacotes**, selecione os desejados e use **Exportar seleção** e **Exportar cópias**. A pasta exibida contém os pacotes. No Dungeondraft, selecione a pasta em **Assets** e ative os pacotes do mapa. Mantenha uma única revisão por ID e guarde cópias anteriores antes de trocá-las.
 5. Encerre pelo botão de energia em **Sessão local**. Após interrupção, reabra o Atlas, confira **Atividade** e simule a mesma biblioteca para aproveitar pacotes concluídos.
 
-A pasta [Amostras](examples/Amostras) do código-fonte contém 34 PNGs que formam 22 exemplos. A [prévia](examples/Previa.png) fica fora da biblioteca. Os vínculos e IDs dependem do cadastro. Mover a biblioteca e cadastrá-la de novo pode gerar outros IDs.
+A pasta [Amostras](examples/Amostras) acompanha o instalador e o código-fonte. Ela contém 34 PNGs que formam 22 exemplos. Copie `examples/Amostras` para uma pasta sua antes de editar. A [prévia](examples/Previa.png) fica fora da biblioteca. Mover a biblioteca e cadastrá-la de novo pode gerar outros IDs.
+
+A conversão funciona offline. Para reparar a instalação, encerre o Atlas e execute o instalador novamente na mesma pasta com acesso à internet. Para remover, use **Aplicativos instalados** do Windows. O reparo pode substituir as amostras fornecidas. A desinstalação remove essas amostras e preserva seus [dados de trabalho](PRIVACY.md) e as exportações separadas.
 
 ## Pix
 

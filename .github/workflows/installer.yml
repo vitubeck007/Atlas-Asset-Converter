@@ -1,0 +1,43 @@
+name: Windows installer
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Published version
+        default: v0.5
+        required: true
+  release:
+    types: [published]
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/installer.yml'
+      - 'tests/installed.cjs'
+      - 'tests/installer.ps1'
+permissions:
+  contents: read
+jobs:
+  installer:
+    runs-on: windows-2025
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Prepare headless browser driver
+        run: npm install --ignore-scripts --no-save --no-audit --no-fund playwright-core@1.66.1
+      - name: Validate public release
+        shell: pwsh
+        env:
+          VERSION: ${{ inputs.tag || github.event.release.tag_name || 'v0.5' }}
+        run: ./tests/installer.ps1
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: installer-evidence
+          path: |
+            evidence/*.log
+            evidence/*.json
+            evidence/atlas-*/etapas.jsonl
+            evidence/atlas-*/falha.png
+          retention-days: 14

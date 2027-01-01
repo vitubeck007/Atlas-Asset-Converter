@@ -28,6 +28,21 @@ A pasta [Amostras](examples/Amostras) acompanha o instalador e o código-fonte. 
 
 A conversão funciona offline. Para reparar a instalação, encerre o Atlas e execute o instalador novamente na mesma pasta com acesso à internet. Para remover, use **Aplicativos instalados** do Windows. O reparo pode substituir as amostras fornecidas. A desinstalação remove essas amostras e preserva seus [dados de trabalho](PRIVACY.md) e as exportações separadas.
 
+## Por dentro do Atlas
+
+![Catálogo do Atlas com os exemplos Cobre e Jade e o lampião selecionado](docs/images/collection.png)
+
+<details>
+<summary>Veja como associar três imagens de acabamento a um telhado</summary>
+
+![Editor de telhados com as imagens do beiral, da cumeeira e da haste diagonal](docs/images/roof-components.png)
+
+</details>
+
+## Dúvidas e sugestões
+
+[Relatar um erro](https://github.com/vitubeck007/Atlas-Asset-Converter/issues/new?template=bug-pt-br.yml) · [Fazer uma pergunta](https://github.com/vitubeck007/Atlas-Asset-Converter/discussions/categories/q-a) · [Sugerir uma ideia](https://github.com/vitubeck007/Atlas-Asset-Converter/discussions/categories/ideas) · [Mostrar seu trabalho](https://github.com/vitubeck007/Atlas-Asset-Converter/discussions/categories/show-and-tell)
+
 ## Pix
 
 O apoio é opcional. Confira o destinatário no seu banco antes de confirmar a doação.

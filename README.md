@@ -28,6 +28,21 @@ Setup and the source archive include [34 PNGs for 22 examples](examples/Amostras
 
 Conversion works offline. To repair the installation, close Atlas and rerun Setup in the same directory with internet access. Uninstall through Windows **Installed apps**. Setup can replace the bundled examples. Uninstall removes them and leaves your [working data](PRIVACY.md) and separate exports intact.
 
+## Inside Atlas
+
+![Atlas collection showing the Copper and Jade examples, with the lantern selected](docs/images/collection.png)
+
+<details>
+<summary>See how three trim images connect to a roof style</summary>
+
+![Roof editor showing the eave, ridge and hip images](docs/images/roof-components.png)
+
+</details>
+
+## Questions and feedback
+
+[Report a bug](https://github.com/vitubeck007/Atlas-Asset-Converter/issues/new?template=bug-en.yml) · [Ask a question](https://github.com/vitubeck007/Atlas-Asset-Converter/discussions/categories/q-a) · [Suggest an idea](https://github.com/vitubeck007/Atlas-Asset-Converter/discussions/categories/ideas) · [Share your work](https://github.com/vitubeck007/Atlas-Asset-Converter/discussions/categories/show-and-tell)
+
 ## Pix
 
 Support is optional. Check the recipient in your banking app before confirming a donation.
